@@ -5,7 +5,7 @@ workers_dev = true
 
 [vars]
 # Raise to 3 when other people use the app (one user today: one manual correction is enough).
-MIN_VOTES = "1"
+MIN_VOTES = "3"
 AGREEMENT = "0.7"
 
 [[d1_databases]]
