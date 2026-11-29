@@ -1,0 +1,40 @@
+name: Update catalog
+
+# Once a day: take the entries that enough GdePare installs agree on from the collector
+# and save them as v1/products.json. Uses only GitHub's built-in token for this repository.
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch agreed entries
+        run: |
+          curl -fsS --retry 3 https://gdepare-catalog.gdepare.workers.dev/export -o /tmp/export.json
+          python3 - <<'PY'
+          import json, datetime
+          new = json.load(open("/tmp/export.json"))["products"]
+          try:
+              old = json.load(open("v1/products.json"))
+          except FileNotFoundError:
+              old = {"products": []}
+          if new != old.get("products"):
+              out = {"format": 1, "updated": datetime.date.today().isoformat(), "products": new}
+              with open("v1/products.json", "w") as f:
+                  json.dump(out, f, ensure_ascii=False, indent=1, sort_keys=True)
+                  f.write("\n")
+          PY
+      - name: Commit if changed
+        run: |
+          git config user.name "gdepare-catalog-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add v1/products.json
+          git diff --cached --quiet || git commit -m "Catalog update $(date -u +%F)"
+          git push

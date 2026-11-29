@@ -1,0 +1,14 @@
+name = "gdepare-catalog"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[vars]
+# Raise to 3 when other people use the app (one user today: one manual correction is enough).
+MIN_VOTES = "1"
+AGREEMENT = "0.7"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "gdepare-catalog"
+database_id = "45e32eda-9be5-480c-a3f0-cbb479fa85a7"
