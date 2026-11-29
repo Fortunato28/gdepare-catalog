@@ -34,6 +34,25 @@ and again by every user.
 New fields (for example nutrition values) may be added later; apps ignore fields they do not know.
 `format` changes only if an existing field changes its meaning.
 
+## News from the developer
+
+`news/v1/messages.json` holds messages shown to every GdePare user (news, important fixes). The app downloads it once a day; nothing is sent.
+
+```json
+{"format": 1, "messages": [
+  {"id": "2026-11-29-hello", "date": "2026-11-29",
+   "title": {"en": "…", "ru": "…", "sr": "…"},
+   "text":  {"en": "…", "ru": "…", "sr": "…"},
+   "link": "https://…",
+   "minVersion": 5, "maxVersion": 9}
+]}
+```
+
+- `id` must be unique and never reused; a new id means a new notification.
+- Serbian is written in Cyrillic (`sr`); the app makes the Latin version. A missing language falls back to `en`.
+- `link` (https only), `minVersion` and `maxVersion` (app `versionCode`) are optional.
+- To post: add a message to the top of the list, commit, push. Phones pick it up within a day.
+
 ## Privacy
 
 Apps send only the normalized product name, its barcode and the category key, with a random install ID

@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "messages": [
+    {
+      "id": "2026-11-29-hello",
+      "date": "2026-11-29",
+      "title": {
+        "en": "Hi from the developer 👋",
+        "ru": "Привет от разработчика 👋",
+        "sr": "Поздрав од програмера 👋"
+      },
+      "text": {
+        "en": "News and important fixes for GdePare will appear here. Something broken or missing? Settings → Feedback.",
+        "ru": "Здесь будут новости и важные исправления GdePare. Что-то сломалось или не хватает? Настройки → Обратная связь.",
+        "sr": "Овде ће се појављивати вести и важне исправке за GdePare. Нешто не ради или недостаје? Подешавања → Повратне информације."
+      }
+    }
+  ]
+}
