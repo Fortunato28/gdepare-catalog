@@ -7,11 +7,12 @@ CREATE TABLE IF NOT EXISTS votes (
   category TEXT NOT NULL,         -- stable category key, e.g. groceries.fish_seafood
   origin TEXT NOT NULL,           -- manual | ai
   updated_at INTEGER NOT NULL,
+  net TEXT,                       -- keyed hash of the sender's network (HMAC of the IP with a secret); the IP is never stored
   PRIMARY KEY (install, name)
 );
 CREATE INDEX IF NOT EXISTS votes_name ON votes (name);
 
--- Simple per-install daily limit against spam.
+-- Daily limits against spam: per install, and per network (install = "net:<hash>").
 CREATE TABLE IF NOT EXISTS quota (
   install TEXT NOT NULL,
   day TEXT NOT NULL,
