@@ -87,7 +87,7 @@ function valid(it) {
 // The export changes once a day at most: cached for an hour, so repeated requests don't cost database reads.
 async function cachedExport(request, env, ctx) {
   const cache = caches.default;
-  const key = new Request(new URL("/export", request.url).toString());
+  const key = new Request(new URL("/export?v=2", request.url).toString());
   const hit = await cache.match(key);
   if (hit) return hit;
   const res = await exportAgreed(env);
@@ -97,7 +97,7 @@ async function cachedExport(request, env, ctx) {
 }
 
 // An entry is exported when at least MIN_VOTES networks voted for a category and it has at least
-// AGREEMENT of all votes for that name. Manual corrections count fully, AI answers half. Several installs
+// AGREEMENT of all votes for that name. Manual corrections and AI answers count the same. Several installs
 // on one network count as one (each network's strongest vote); votes from before networks were recorded
 // count per install.
 async function exportAgreed(env) {
@@ -105,7 +105,7 @@ async function exportAgreed(env) {
   const agreement = Number(env.AGREEMENT || 0.7);
   const { results } = await env.DB.prepare(
     "SELECT name, category, MAX(gtin) AS gtin, SUM(w) AS weight FROM (" +
-      "SELECT name, category, MAX(gtin) AS gtin, MAX(CASE WHEN origin = 'manual' THEN 1.0 ELSE 0.5 END) AS w " +
+      "SELECT name, category, MAX(gtin) AS gtin, 1.0 AS w " +
       "FROM votes GROUP BY name, category, COALESCE(net, install)) GROUP BY name, category",
   ).all();
   const byName = new Map();

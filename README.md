@@ -58,7 +58,7 @@ New fields (for example nutrition values) may be added later; apps ignore fields
 Apps send only the normalized product name, its barcode and the category key, with a random install ID
 that the collector stores only as a hash. No amounts, shops, dates, names or accounts.
 An entry is published when enough different installs agree on it (`MIN_VOTES`, `AGREEMENT` in
-`collector/wrangler.toml`); AI answers count half of a manual correction.
+`collector/wrangler.toml`); AI answers count the same as a manual correction.
 
 ## License
 

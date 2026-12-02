@@ -1,5 +1,29 @@
 {
  "format": 1,
- "products": [],
- "updated": "2026-11-29"
+ "products": [
+  {
+   "category": "pharmacy",
+   "gtin": "8606103170019",
+   "name": "1503026 aerius ftbl.10x5mg schp"
+  },
+  {
+   "category": "pharmacy",
+   "gtin": "3337872413018",
+   "name": "2751920 lrp cicaplast balz.100ml 6847"
+  },
+  {
+   "category": "other",
+   "gtin": "8606033711894",
+   "name": "cig.winston xspression long/kom"
+  },
+  {
+   "category": "cafes_restaurants.drinks",
+   "name": "coca cola zero 0.25"
+  },
+  {
+   "category": "cafes_restaurants.restaurants",
+   "name": "mortadella e pistacchi"
+  }
+ ],
+ "updated": "2026-12-02"
 }
