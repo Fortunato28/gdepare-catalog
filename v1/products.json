@@ -18,11 +18,21 @@
   },
   {
    "category": "cafes_restaurants.drinks",
-   "name": "coca cola zero 0.25"
+   "name": "coca cola zero 0.25",
+   "place": "restaurant"
   },
   {
    "category": "cafes_restaurants.restaurants",
-   "name": "mortadella e pistacchi"
+   "name": "mortadella e pistacchi",
+   "place": "restaurant"
+  },
+  {
+   "category": "training.sports_nutrition",
+   "name": "ogtrovit supreme pure creatine, 3004"
+  },
+  {
+   "category": "groceries.sweets_snacks",
+   "name": "stane perecs elephant 300g"
   }
  ],
  "updated": "2026-12-02"

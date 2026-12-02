@@ -16,6 +16,9 @@ const NAME_RE = /^[\p{L}\p{N} .,%/&'()+*×-]+$/u;
 const MAX_ITEMS = 100;
 const MAX_PER_DAY = 2000;
 const MAX_PER_NETWORK_DAY = 3000;
+// The kind of place a product was bought at, when that changes its category (a cola in a restaurant is a
+// restaurant drink, in a supermarket it is groceries). "" = an ordinary shop. Never the shop's name.
+const PLACES = ["", "restaurant", "fast_food", "cafe", "delivery", "bar"];
 const WEB_ORIGINS = ["https://fortunato28.github.io"];
 const EXPORT_CACHE_SECONDS = 3600;
 
@@ -56,10 +59,10 @@ async function submit(request, env) {
   const now = Date.now();
   const statements = items.map((it) =>
     env.DB.prepare(
-      "INSERT INTO votes (install, name, gtin, category, origin, updated_at, net) VALUES (?, ?, ?, ?, ?, ?, ?) " +
-        "ON CONFLICT (install, name) DO UPDATE SET gtin = excluded.gtin, category = excluded.category, " +
+      "INSERT INTO votes (install, name, place, gtin, category, origin, updated_at, net) VALUES (?, ?, ?, ?, ?, ?, ?, ?) " +
+        "ON CONFLICT (install, name, place) DO UPDATE SET gtin = excluded.gtin, category = excluded.category, " +
         "origin = excluded.origin, updated_at = excluded.updated_at, net = excluded.net",
-    ).bind(install, it.name, it.gtin || null, it.category, it.origin === "ai" ? "ai" : "manual", now, net),
+    ).bind(install, it.name, it.place || "", it.gtin || null, it.category, it.origin === "ai" ? "ai" : "manual", now, net),
   );
   statements.push(
     env.DB.prepare(
@@ -80,14 +83,15 @@ function valid(it) {
     it && typeof it.name === "string" && it.name.length >= 2 && it.name.length <= 120 && NAME_RE.test(it.name) &&
     !/https?:|www\./i.test(it.name) &&
     typeof it.category === "string" && KEY_RE.test(it.category) && it.category.length <= 64 &&
-    (it.gtin == null || (typeof it.gtin === "string" && /^[0-9]{8,14}$/.test(it.gtin)))
+    (it.gtin == null || (typeof it.gtin === "string" && /^[0-9]{8,14}$/.test(it.gtin))) &&
+    (it.place == null || PLACES.includes(it.place))
   );
 }
 
 // The export changes once a day at most: cached for an hour, so repeated requests don't cost database reads.
 async function cachedExport(request, env, ctx) {
   const cache = caches.default;
-  const key = new Request(new URL("/export?v=2", request.url).toString());
+  const key = new Request(new URL("/export?v=3", request.url).toString());
   const hit = await cache.match(key);
   if (hit) return hit;
   const res = await exportAgreed(env);
@@ -104,26 +108,30 @@ async function exportAgreed(env) {
   const minVotes = Number(env.MIN_VOTES || 3);
   const agreement = Number(env.AGREEMENT || 0.7);
   const { results } = await env.DB.prepare(
-    "SELECT name, category, MAX(gtin) AS gtin, SUM(w) AS weight FROM (" +
-      "SELECT name, category, MAX(gtin) AS gtin, 1.0 AS w " +
-      "FROM votes GROUP BY name, category, COALESCE(net, install)) GROUP BY name, category",
+    "SELECT name, place, category, MAX(gtin) AS gtin, SUM(w) AS weight FROM (" +
+      "SELECT name, place, category, MAX(gtin) AS gtin, 1.0 AS w " +
+      "FROM votes GROUP BY name, place, category, COALESCE(net, install)) GROUP BY name, place, category",
   ).all();
+  // Agreement is counted per product and place: a cola has one category in shops, another in restaurants.
   const byName = new Map();
   for (const r of results) {
-    if (!byName.has(r.name)) byName.set(r.name, []);
-    byName.get(r.name).push(r);
+    const k = r.name + "\u0000" + r.place;
+    if (!byName.has(k)) byName.set(k, []);
+    byName.get(k).push(r);
   }
   const products = [];
-  for (const [name, rows] of byName) {
+  for (const [, rows] of byName) {
+    const { name, place } = rows[0];
     const total = rows.reduce((s, r) => s + r.weight, 0);
     const best = rows.reduce((a, b) => (b.weight > a.weight ? b : a));
     if (best.weight >= minVotes && best.weight / total >= agreement) {
       const p = { name, category: best.category };
+      if (place) p.place = place;
       if (best.gtin) p.gtin = best.gtin;
       products.push(p);
     }
   }
-  products.sort((a, b) => a.name.localeCompare(b.name));
+  products.sort((a, b) => a.name.localeCompare(b.name) || (a.place || "").localeCompare(b.place || ""));
   return json({ products });
 }
 

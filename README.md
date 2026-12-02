@@ -30,6 +30,10 @@ and again by every user.
 - `gtin` — barcode, if known.
 - `category` — stable category key (`groceries`, `groceries.fish_seafood`, `training.sports_nutrition`, …),
   the same in every app whatever the user calls the category.
+- `place` — only when the category depends on where the product was bought: `restaurant`, `fast_food`,
+  `cafe`, `delivery` or `bar` (a cola in a restaurant is a restaurant drink, in a shop it is groceries).
+  An entry with a `place` applies only to purchases at that kind of place; one without applies to shops.
+  The kind of place comes from the shop's name on the phone; the shop's name itself is never sent.
 
 New fields (for example nutrition values) may be added later; apps ignore fields they do not know.
 `format` changes only if an existing field changes its meaning.
