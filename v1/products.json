@@ -12,9 +12,24 @@
    "name": "2751920 lrp cicaplast balz.100ml 6847"
   },
   {
+   "category": "groceries.grains_pasta",
+   "name": "cerealije nesquick žitarice 225g",
+   "place": "delivery"
+  },
+  {
+   "category": "groceries.sweets_snacks",
+   "name": "chipsy x cut tzatziki 85g/24",
+   "place": "delivery"
+  },
+  {
    "category": "other",
    "gtin": "8606033711894",
    "name": "cig.winston xspression long/kom"
+  },
+  {
+   "category": "groceries.sweets_snacks",
+   "name": "čips slani classic chipsy 140g",
+   "place": "delivery"
   },
   {
    "category": "cafes_restaurants.drinks",
@@ -22,9 +37,43 @@
    "place": "restaurant"
   },
   {
+   "category": "groceries.dairy_eggs",
+   "name": "grekos high protein jogurt 150g",
+   "place": "delivery"
+  },
+  {
+   "category": "groceries.dairy_eggs",
+   "name": "jogurt voćni šumsko voće grekos 400g",
+   "place": "delivery"
+  },
+  {
+   "category": "groceries.fish_seafood",
+   "name": "losos hladno dimljeni so kristal 100g",
+   "place": "delivery"
+  },
+  {
+   "category": "groceries.dairy_eggs",
+   "name": "mleko dugotrajno 0.5%mm moja kravica 1l",
+   "place": "delivery"
+  },
+  {
    "category": "cafes_restaurants.restaurants",
    "name": "mortadella e pistacchi",
    "place": "restaurant"
+  },
+  {
+   "category": "groceries.drinks",
+   "name": "mountain dew 330ml"
+  },
+  {
+   "category": "groceries.drinks",
+   "name": "mountain dew 330ml",
+   "place": "delivery"
+  },
+  {
+   "category": "cafes_restaurants.coffee",
+   "name": "multipack nuii coffee 3x90ml",
+   "place": "delivery"
   },
   {
    "category": "training.sports_nutrition",
@@ -32,8 +81,22 @@
   },
   {
    "category": "groceries.sweets_snacks",
+   "name": "praline toffifee 125g"
+  },
+  {
+   "category": "groceries.sweets_snacks",
+   "name": "praline toffifee 125g",
+   "place": "delivery"
+  },
+  {
+   "category": "groceries.drinks",
+   "name": "sok coca-cola zero 1.5l",
+   "place": "delivery"
+  },
+  {
+   "category": "groceries.sweets_snacks",
    "name": "stane perecs elephant 300g"
   }
  ],
- "updated": "2026-12-02"
+ "updated": "2026-12-06"
 }
