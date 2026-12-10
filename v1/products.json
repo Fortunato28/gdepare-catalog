@@ -71,7 +71,7 @@
    "place": "delivery"
   },
   {
-   "category": "cafes_restaurants.coffee",
+   "category": "groceries.sweets_snacks",
    "name": "multipack nuii coffee 3x90ml",
    "place": "delivery"
   },
@@ -96,7 +96,11 @@
   {
    "category": "groceries.sweets_snacks",
    "name": "stane perecs elephant 300g"
+  },
+  {
+   "category": "groceries.grains_pasta",
+   "name": "zitarice nesquik 1kg nes kom"
   }
  ],
- "updated": "2026-12-06"
+ "updated": "2026-12-10"
 }
