@@ -2,6 +2,12 @@
  "format": 1,
  "products": [
   {
+   "category": "cafes_restaurants.food_delivery",
+   "gtin": "99990068",
+   "name": "****wolt****",
+   "place": "restaurant"
+  },
+  {
    "category": "pharmacy",
    "gtin": "8606103170019",
    "name": "1503026 aerius ftbl.10x5mg schp"
@@ -10,6 +16,10 @@
    "category": "pharmacy",
    "gtin": "3337872413018",
    "name": "2751920 lrp cicaplast balz.100ml 6847"
+  },
+  {
+   "category": "fees_taxes",
+   "name": "bod (kom)"
   },
   {
    "category": "groceries.grains_pasta",
@@ -42,6 +52,12 @@
    "place": "delivery"
   },
   {
+   "category": "cafes_restaurants.coffee",
+   "gtin": "00006404",
+   "name": "jagoda kolac",
+   "place": "restaurant"
+  },
+  {
    "category": "groceries.dairy_eggs",
    "name": "jogurt voćni šumsko voće grekos 400g",
    "place": "delivery"
@@ -50,6 +66,18 @@
    "category": "groceries.fish_seafood",
    "name": "losos hladno dimljeni so kristal 100g",
    "place": "delivery"
+  },
+  {
+   "category": "cafes_restaurants.fast_food",
+   "gtin": "00002012",
+   "name": "mcshaker fries",
+   "place": "restaurant"
+  },
+  {
+   "category": "cafes_restaurants.fast_food",
+   "gtin": "00001102",
+   "name": "mcwrap gril chicken",
+   "place": "restaurant"
   },
   {
    "category": "groceries.dairy_eggs",
@@ -102,5 +130,5 @@
    "name": "zitarice nesquik 1kg nes kom"
   }
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }
