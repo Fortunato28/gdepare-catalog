@@ -45,6 +45,10 @@
    "name": "cig.winston xspression long/kom"
   },
   {
+   "category": "other",
+   "name": "cigarete winston xspression long/kom"
+  },
+  {
    "category": "groceries.sweets_snacks",
    "name": "čips slani classic chipsy 140g",
    "place": "delivery"
@@ -53,6 +57,10 @@
    "category": "cafes_restaurants.drinks",
    "name": "coca cola zero 0.25",
    "place": "restaurant"
+  },
+  {
+   "category": "other",
+   "name": "foto za dok hitno"
   },
   {
    "category": "groceries.dairy_eggs",
@@ -112,6 +120,10 @@
    "place": "delivery"
   },
   {
+   "category": "groceries.sweets_snacks",
+   "name": "nutrino lab berry blos.mix180g/kom"
+  },
+  {
    "category": "training.sports_nutrition",
    "name": "ogtrovit supreme pure creatine, 3004"
   },
@@ -138,5 +150,5 @@
    "name": "zitarice nesquik 1kg nes kom"
   }
  ],
- "updated": "2026-12-13"
+ "updated": "2026-12-14"
 }
