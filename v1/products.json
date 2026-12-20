@@ -79,6 +79,10 @@
    "place": "delivery"
   },
   {
+   "category": "groceries.frozen_food",
+   "name": "lasagna"
+  },
+  {
    "category": "groceries.fish_seafood",
    "name": "losos hladno dimljeni so kristal 100g",
    "place": "delivery"
@@ -137,6 +141,10 @@
    "place": "delivery"
   },
   {
+   "category": "fees_taxes",
+   "name": "service charge 10%"
+  },
+  {
    "category": "groceries.drinks",
    "name": "sok coca-cola zero 1.5l",
    "place": "delivery"
@@ -146,9 +154,13 @@
    "name": "stane perecs elephant 300g"
   },
   {
+   "category": "cafes_restaurants.restaurants",
+   "name": "steak taco salad"
+  },
+  {
    "category": "groceries.grains_pasta",
    "name": "zitarice nesquik 1kg nes kom"
   }
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-20"
 }
