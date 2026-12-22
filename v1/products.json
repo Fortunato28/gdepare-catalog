@@ -26,6 +26,10 @@
    "name": "2751920 lrp cicaplast balz.100ml 6847"
   },
   {
+   "category": "pharmacy",
+   "name": "aloe vera vitara plus panthenol 120g white (ขาว)"
+  },
+  {
    "category": "fees_taxes",
    "name": "bod (kom)"
   },
@@ -59,8 +63,16 @@
    "place": "restaurant"
   },
   {
+   "category": "pharmacy",
+   "name": "combizym 10's."
+  },
+  {
    "category": "other",
    "name": "foto za dok hitno"
+  },
+  {
+   "category": "pharmacy",
+   "name": "green even mosquito repellent spray 30 ml"
   },
   {
    "category": "groceries.dairy_eggs",
@@ -142,6 +154,10 @@
   },
   {
    "category": "fees_taxes",
+   "name": "service charge (3.05%)"
+  },
+  {
+   "category": "fees_taxes",
    "name": "service charge 10%"
   },
   {
@@ -162,5 +178,5 @@
    "name": "zitarice nesquik 1kg nes kom"
   }
  ],
- "updated": "2026-12-20"
+ "updated": "2026-12-22"
 }
