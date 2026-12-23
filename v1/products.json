@@ -26,17 +26,36 @@
    "name": "2751920 lrp cicaplast balz.100ml 6847"
   },
   {
+   "category": "cafes_restaurants.fast_food",
+   "name": "ali's special salad chicken",
+   "place": "fast_food"
+  },
+  {
    "category": "pharmacy",
    "name": "aloe vera vitara plus panthenol 120g white (ขาว)"
+  },
+  {
+   "category": "cafes_restaurants.drinks",
+   "name": "apple spinach juice",
+   "place": "fast_food"
   },
   {
    "category": "fees_taxes",
    "name": "bod (kom)"
   },
   {
+   "category": "cafes_restaurants.coffee",
+   "name": "caramel macchiato(hot)"
+  },
+  {
    "category": "groceries.grains_pasta",
    "name": "cerealije nesquick žitarice 225g",
    "place": "delivery"
+  },
+  {
+   "category": "cafes_restaurants.fast_food",
+   "name": "chicken meatball with buckwheat",
+   "place": "fast_food"
   },
   {
    "category": "groceries.sweets_snacks",
@@ -67,8 +86,22 @@
    "name": "combizym 10's."
   },
   {
+   "category": "clothing",
+   "name": "cro u jb purple hibi"
+  },
+  {
+   "category": "cafes_restaurants.fast_food",
+   "name": "egg (1 pc.) / яйco (1 št.)",
+   "place": "fast_food"
+  },
+  {
    "category": "other",
    "name": "foto za dok hitno"
+  },
+  {
+   "category": "cafes_restaurants.drinks",
+   "name": "fresh juice & coconut mango",
+   "place": "fast_food"
   },
   {
    "category": "pharmacy",
@@ -95,9 +128,24 @@
    "name": "lasagna"
   },
   {
+   "category": "cafes_restaurants.drinks",
+   "name": "lemonades classic / klassičeskiй",
+   "place": "fast_food"
+  },
+  {
+   "category": "cafes_restaurants.drinks",
+   "name": "lemonades strawberry / klubnika",
+   "place": "fast_food"
+  },
+  {
    "category": "groceries.fish_seafood",
    "name": "losos hladno dimljeni so kristal 100g",
    "place": "delivery"
+  },
+  {
+   "category": "entertainment.bars_nightlife",
+   "name": "malibu pineapple",
+   "place": "fast_food"
   },
   {
    "category": "cafes_restaurants.fast_food",
@@ -110,6 +158,26 @@
    "gtin": "00001102",
    "name": "mcwrap gril chicken",
    "place": "restaurant"
+  },
+  {
+   "category": "cafes_restaurants.fast_food",
+   "name": "md01. beef goulash / gulяš iz govяdinы, mashed potatoes / kartofelьnoe pюre",
+   "place": "fast_food"
+  },
+  {
+   "category": "cafes_restaurants.fast_food",
+   "name": "md03. grilled salmon steak / steйk iz lososя, french fried / kartofelь fri",
+   "place": "fast_food"
+  },
+  {
+   "category": "cafes_restaurants.fast_food",
+   "name": "md04. grilled shrimp skewers / krevetki-grilь na špažkah, noodles / lapša",
+   "place": "fast_food"
+  },
+  {
+   "category": "cafes_restaurants.fast_food",
+   "name": "md04. grilled shrimp skewers / krevetki-grilь na špažkah, rice / ris",
+   "place": "fast_food"
   },
   {
    "category": "groceries.dairy_eggs",
@@ -131,9 +199,18 @@
    "place": "delivery"
   },
   {
+   "category": "clothing",
+   "name": "mrl n hydro moc come"
+  },
+  {
    "category": "groceries.sweets_snacks",
    "name": "multipack nuii coffee 3x90ml",
    "place": "delivery"
+  },
+  {
+   "category": "cafes_restaurants.fast_food",
+   "name": "noodles / lapša",
+   "place": "fast_food"
   },
   {
    "category": "groceries.sweets_snacks",
@@ -142,6 +219,20 @@
   {
    "category": "training.sports_nutrition",
    "name": "ogtrovit supreme pure creatine, 3004"
+  },
+  {
+   "category": "cafes_restaurants.fast_food",
+   "name": "olivier salad",
+   "place": "fast_food"
+  },
+  {
+   "category": "training.sports_equipment",
+   "name": "p1h u pro ball 3 sta"
+  },
+  {
+   "category": "cafes_restaurants.drinks",
+   "name": "pineapple shake",
+   "place": "fast_food"
   },
   {
    "category": "groceries.sweets_snacks",
@@ -153,6 +244,11 @@
    "place": "delivery"
   },
   {
+   "category": "cafes_restaurants.fast_food",
+   "name": "salmon combo set",
+   "place": "fast_food"
+  },
+  {
    "category": "fees_taxes",
    "name": "service charge (3.05%)"
   },
@@ -161,9 +257,23 @@
    "name": "service charge 10%"
   },
   {
+   "category": "cafes_restaurants.fast_food",
+   "name": "shrimp tom yum with rice",
+   "place": "fast_food"
+  },
+  {
    "category": "groceries.drinks",
    "name": "sok coca-cola zero 1.5l",
    "place": "delivery"
+  },
+  {
+   "category": "cafes_restaurants.fast_food",
+   "name": "sp02. chicken soup / kurinый sup, with greens / s zelenью",
+   "place": "fast_food"
+  },
+  {
+   "category": "other",
+   "name": "ssp u tb racket 3 st"
   },
   {
    "category": "groceries.sweets_snacks",
@@ -174,9 +284,24 @@
    "name": "steak taco salad"
   },
   {
+   "category": "cafes_restaurants.drinks",
+   "name": "strawberry italian soda",
+   "place": "fast_food"
+  },
+  {
+   "category": "fees_taxes",
+   "name": "vat 7%",
+   "place": "fast_food"
+  },
+  {
+   "category": "cafes_restaurants.drinks",
+   "name": "watermelon shake",
+   "place": "fast_food"
+  },
+  {
    "category": "groceries.grains_pasta",
    "name": "zitarice nesquik 1kg nes kom"
   }
  ],
- "updated": "2026-12-22"
+ "updated": "2026-12-23"
 }
