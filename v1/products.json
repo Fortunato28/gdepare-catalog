@@ -44,6 +44,15 @@
    "name": "bod (kom)"
   },
   {
+   "category": "cafes_restaurants.restaurants",
+   "name": "buffet 599.- adults",
+   "place": "restaurant"
+  },
+  {
+   "category": "cafes_restaurants.restaurants",
+   "name": "buffet 599.-- adults"
+  },
+  {
    "category": "cafes_restaurants.coffee",
    "name": "caramel macchiato(hot)"
   },
@@ -299,9 +308,13 @@
    "place": "fast_food"
   },
   {
+   "category": "pharmacy",
+   "name": "yadom pastel inhaler (ยาดม ตรา พาสเทล)"
+  },
+  {
    "category": "groceries.grains_pasta",
    "name": "zitarice nesquik 1kg nes kom"
   }
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }
