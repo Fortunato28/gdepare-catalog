@@ -104,6 +104,14 @@
    "place": "fast_food"
   },
   {
+   "category": "cafes_restaurants.drinks",
+   "name": "electric green"
+  },
+  {
+   "category": "cafes_restaurants.restaurants",
+   "name": "f53 grilled mixed seafood"
+  },
+  {
    "category": "other",
    "name": "foto za dok hitno"
   },
@@ -240,6 +248,10 @@
   },
   {
    "category": "cafes_restaurants.drinks",
+   "name": "passionate"
+  },
+  {
+   "category": "cafes_restaurants.drinks",
    "name": "pineapple shake",
    "place": "fast_food"
   },
@@ -298,9 +310,21 @@
    "place": "fast_food"
   },
   {
+   "category": "cafes_restaurants.restaurants",
+   "name": "sweet and sour stir fried"
+  },
+  {
+   "category": "fees_taxes",
+   "name": "tax (7%)"
+  },
+  {
    "category": "fees_taxes",
    "name": "vat 7%",
    "place": "fast_food"
+  },
+  {
+   "category": "cafes_restaurants.drinks",
+   "name": "virgin mojito"
   },
   {
    "category": "cafes_restaurants.drinks",
@@ -316,5 +340,5 @@
    "name": "zitarice nesquik 1kg nes kom"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-26"
 }
